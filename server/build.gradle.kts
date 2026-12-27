@@ -20,6 +20,11 @@ dependencies {
     implementation("io.ktor:ktor-server-auth-jvm")
     implementation("io.ktor:ktor-server-auth-jwt-jvm")
 
+    //To read secret from .env file
+    implementation("io.github.cdimascio:dotenv-kotlin:6.4.1")
+
+    implementation("com.google.firebase:firebase-admin:9.4.3")
+
     // Content Negotiation
     implementation(libs.ktor.server.content.negotiation)
     implementation(libs.ktor.serialization.gson)

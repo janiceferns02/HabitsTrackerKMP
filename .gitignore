@@ -17,3 +17,5 @@ captures
 !*.xcworkspace/contents.xcworkspacedata
 **/xcshareddata/WorkspaceSettings.xcsettings
 node_modules/
+/server/src/main/resources/.env
+/server/src/main/resources/secrets/habitstracker-firebase-svc-ac.json
