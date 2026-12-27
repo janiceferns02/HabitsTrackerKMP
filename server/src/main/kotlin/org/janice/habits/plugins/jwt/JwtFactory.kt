@@ -3,18 +3,19 @@ package org.janice.habits.plugins.jwt
 import com.auth0.jwt.JWT
 import com.auth0.jwt.algorithms.Algorithm
 import com.google.gson.Gson
+import io.github.cdimascio.dotenv.dotenv
 import java.time.Duration
 import java.util.Date
 
 object JwtFactory {
 
-    val secret: String = "jwt-secret"
+    val secret: String = dotenv().get("jwt-secret")
 
-    val audience: String = "jwt-audience"
+    val audience: String = "https://habits-tracker.com"
 
-    val issuer: String = "jwt-issuer"
+    val issuer: String = "https://habits-tracker.com"
 
-    val realm: String = "jwt-realm"
+    val realm: String = "HabitsTrackerAPI"
 
     fun generate(claim: JwtClaim) : String {
         return JWT.create()
